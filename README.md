@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/cover-16x9.jpg" alt="aegnt-27 — Peak Human Authenticity Achievement Engine - 27 distinct behavioral patterns for 98%+ AI detection resistance" width="100%" />
+</p>
+
 ╔══════════════════════════════════════════════════════════════════════════════════════════════════════════════════╗
 ║                                                                                                ║
 ║    ██╗    ██╗ █████╗ ████████╗ ██████╗██╗  ██╗     ██████╗██╗  ██╗██╗ ██████╗ ██████╗ ██╗███╗   ██╗ ██████╗          ║
